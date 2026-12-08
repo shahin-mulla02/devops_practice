@@ -1,3 +1,0 @@
-gmail="shahinmulla851@gmail.com"
-password="Shahinmulla@02"
-//to remove git rm --cached filename.txt
