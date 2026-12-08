@@ -1,0 +1,6 @@
+gmail="shahinmulla851@gmail.com"
+password="Shahinmulla@02"
+//to remove git rm --cached filename.txt
+//to get github repo from cmd---- git clone repolink
+to print in file=echo "write what you want"
+to see what is there in file=cat filename
